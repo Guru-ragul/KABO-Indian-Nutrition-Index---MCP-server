@@ -244,15 +244,17 @@ TARGETS = [
  {"situation": "Chronic kidney disease",
   "note": "Set by a nephrologist. General targets do not apply."},
 ]
-COST = [{"source": "Soya chunks", "inr_per_10g_protein": 6},
-        {"source": "Toor or moong dal", "inr_per_10g_protein": 8},
-        {"source": "Eggs", "inr_per_10g_protein": 12},
-        {"source": "Roasted chana", "inr_per_10g_protein": 14},
-        {"source": "Curd, homemade", "inr_per_10g_protein": 18},
-        {"source": "Milk", "inr_per_10g_protein": 20},
-        {"source": "Paneer", "inr_per_10g_protein": 28},
-        {"source": "Whey protein, mid-range", "inr_per_10g_protein": 35},
-        {"source": "Imported whey isolate", "inr_per_10g_protein": 60}]
+# Cost per 10 g of protein, from the KABO Indian Protein Cost Index 2026
+# (https://kabo.co.in/blogs/news/indian-protein-cost-index): price per 100 g / IFCT 2017 protein per 100 g,
+# typical July 2026 India retail. Re-synced 30 Nov 2026 (paneer IFCT 18.86 g -> Rs 2.12/g).
+_CI = "https://kabo.co.in/blogs/news/indian-protein-cost-index"
+COST = [{"source": s, "inr_per_10g_protein": v, "source_url": _CI} for s, v in [
+    ("Soya chunks", 2.5), ("Whole soybean", 2.6), ("Masoor dal", 4.4), ("Moong dal", 4.9),
+    ("Chana dal", 5.1), ("Peanuts", 5.1), ("Besan", 5.7), ("Toor dal", 5.8), ("Urad dal", 5.8),
+    ("Sattu", 6.0), ("Kabuli chana", 6.4), ("Rajma", 6.6), ("Eggs", 9.8), ("Chicken breast", 11.8),
+    ("Milk", 18.8), ("Paneer", 21.2), ("Tofu", 22.7), ("Curd", 22.9), ("Plant protein powder (pea/rice)", 28.6),
+    ("Whey protein concentrate", 30.8), ("Chia seeds", 35.3), ("Almonds", 40.9),
+    ("KABO all-in-one shake (60-shake pack)", 66.0)]]
 MEAL = [{"age_band": "20-35", "protein_per_meal_g": 20},
         {"age_band": "50-65", "protein_per_meal_g": 30},
         {"age_band": "65+", "protein_per_meal_g": 30,
