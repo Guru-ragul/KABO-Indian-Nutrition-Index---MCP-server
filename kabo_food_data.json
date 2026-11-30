@@ -100,8 +100,8 @@
     "medical": "not a substitute for medical treatment; people with kidney disease, pregnant or breastfeeding, or on prescribed diets should check with their doctor first"
    },
    "rating": {
-    "average": "4.68",
-    "count": 275,
+    "average": "4.81",
+    "count": 540,
     "source": "Judge.me reviews on kabo.co.in"
    },
    "variants": [
@@ -173,8 +173,8 @@
     "medical": "not a substitute for medical treatment; people with kidney disease, pregnant or breastfeeding, or on prescribed diets should check with their doctor first"
    },
    "rating": {
-    "average": "4.95",
-    "count": 65,
+    "average": "4.81",
+    "count": 540,
     "source": "Judge.me reviews on kabo.co.in"
    },
    "variants": [
@@ -3363,6 +3363,13 @@
      "unit": "g"
     },
     {
+     "item": "5 egg whites",
+     "stated": "about 18 g",
+     "low": 18.0,
+     "high": null,
+     "unit": "g"
+    },
+    {
      "item": "Boiled egg",
      "stated": "about 6 g",
      "low": 6.0,
@@ -3391,6 +3398,27 @@
      "unit": "g"
     },
     {
+     "item": "4 whole eggs",
+     "stated": "about 24 g",
+     "low": 24.0,
+     "high": null,
+     "unit": "g"
+    },
+    {
+     "item": "5 whole eggs",
+     "stated": "about 30 g",
+     "low": 30.0,
+     "high": null,
+     "unit": "g"
+    },
+    {
+     "item": "6 whole eggs",
+     "stated": "about 36 g",
+     "low": 36.0,
+     "high": null,
+     "unit": "g"
+    },
+    {
      "item": "Poached",
      "stated": "about 6 g",
      "low": 6.0,
@@ -3408,13 +3436,6 @@
      "item": "Bhurji, two eggs",
      "stated": "about 12 g",
      "low": 12.0,
-     "high": null,
-     "unit": "g"
-    },
-    {
-     "item": "Half-fry in ghee",
-     "stated": "about 6 g",
-     "low": 6.0,
      "high": null,
      "unit": "g"
     }
@@ -4829,6 +4850,41 @@
      "unit": "g"
     },
     {
+     "item": "50 g",
+     "stated": "9-10 g",
+     "low": 9.0,
+     "high": 10.0,
+     "unit": "g"
+    },
+    {
+     "item": "100 g",
+     "stated": "18-20 g",
+     "low": 18.0,
+     "high": 20.0,
+     "unit": "g"
+    },
+    {
+     "item": "150 g",
+     "stated": "27-30 g",
+     "low": 27.0,
+     "high": 30.0,
+     "unit": "g"
+    },
+    {
+     "item": "200 g",
+     "stated": "36-40 g",
+     "low": 36.0,
+     "high": 40.0,
+     "unit": "g"
+    },
+    {
+     "item": "250 g",
+     "stated": "45-50 g",
+     "low": 45.0,
+     "high": 50.0,
+     "unit": "g"
+    },
+    {
      "item": "Soya chunks (dry)",
      "stated": "~52 g",
      "low": 52.0,
@@ -4847,27 +4903,6 @@
      "stated": "~24 g",
      "low": 24.0,
      "high": null,
-     "unit": "g"
-    },
-    {
-     "item": "Tofu (firm)",
-     "stated": "~8–12 g",
-     "low": 8.0,
-     "high": 12.0,
-     "unit": "g"
-    },
-    {
-     "item": "Curd / dahi",
-     "stated": "~3–4 g",
-     "low": 3.0,
-     "high": 4.0,
-     "unit": "g"
-    },
-    {
-     "item": "1 roti (whole wheat)",
-     "stated": "~2.5–3 g per roti",
-     "low": 2.5,
-     "high": 3.0,
      "unit": "g"
     }
    ]
@@ -6709,9 +6744,19 @@
    "url": "https://kabo.co.in/blogs/news/amla-benefits-for-hair-skin-immunity"
   },
   {
+   "handle": "amul-protein-lassi-buttermilk-review-india",
+   "title": "Amul Protein Lassi and Buttermilk: Label, Price, Who It Suits",
+   "url": "https://kabo.co.in/blogs/news/amul-protein-lassi-buttermilk-review-india"
+  },
+  {
    "handle": "anaemia-diet-india",
    "title": "Anaemia in India: Why It's So Common &amp; Food-First Steps",
    "url": "https://kabo.co.in/blogs/news/anaemia-diet-india"
+  },
+  {
+   "handle": "anjeer-figs-benefits-india",
+   "title": "Anjeer (Figs) Benefits: Nutrition, Myths and How Many a Day",
+   "url": "https://kabo.co.in/blogs/news/anjeer-figs-benefits-india"
   },
   {
    "handle": "anti-ageing-nutrition-india",
@@ -6849,9 +6894,19 @@
    "url": "https://kabo.co.in/blogs/news/beetroot-powder-benefits-india"
   },
   {
+   "handle": "belly-fat-exercises-at-home-india",
+   "title": "Belly Fat Exercises at Home: What Works, and Why Crunches Fail",
+   "url": "https://kabo.co.in/blogs/news/belly-fat-exercises-at-home-india"
+  },
+  {
    "handle": "bengali-veg-meal-protein-india",
    "title": "Protein in a Bengali Veg Meal: Dal-Bhaat, Chholar Dal and More",
    "url": "https://kabo.co.in/blogs/news/bengali-veg-meal-protein-india"
+  },
+  {
+   "handle": "berberine-benefits-evidence-india",
+   "title": "Berberine: 'Nature's Ozempic'? What the Evidence Says",
+   "url": "https://kabo.co.in/blogs/news/berberine-benefits-evidence-india"
   },
   {
    "handle": "besan-vs-moong-cheela-protein",
@@ -6992,6 +7047,11 @@
    "handle": "best-one-shake-protein-routine-india",
    "title": "Best Protein for a Simple One-Shake Routine in India",
    "url": "https://kabo.co.in/blogs/news/best-one-shake-protein-routine-india"
+  },
+  {
+   "handle": "best-pea-protein-powder-india",
+   "title": "Pea Protein Powder in India: How to Choose (Price per Gram)",
+   "url": "https://kabo.co.in/blogs/news/best-pea-protein-powder-india"
   },
   {
    "handle": "best-plant-protein-for-beginners-vegetarians-india",
@@ -7177,6 +7237,11 @@
    "handle": "best-protein-powder-for-beginners-india",
    "title": "Best Protein Powder for Beginners in India (2027 Honest Guide)",
    "url": "https://kabo.co.in/blogs/news/best-protein-powder-for-beginners-india"
+  },
+  {
+   "handle": "best-protein-powder-for-men-india",
+   "title": "Protein Powder for Men in India: Price per Gram, Fairly Compared",
+   "url": "https://kabo.co.in/blogs/news/best-protein-powder-for-men-india"
   },
   {
    "handle": "best-protein-powder-for-seniors-india",
@@ -7619,6 +7684,11 @@
    "url": "https://kabo.co.in/blogs/news/calcium-rich-indian-foods"
   },
   {
+   "handle": "calcium-tablets-vs-food-india",
+   "title": "Calcium Tablets vs Food: Do You Actually Need Them?",
+   "url": "https://kabo.co.in/blogs/news/calcium-tablets-vs-food-india"
+  },
+  {
    "handle": "calcium-vitamin-d-bone-health-india",
    "title": "Bone Health in India: Calcium, Vitamin D and What to Actually Eat",
    "url": "https://kabo.co.in/blogs/news/calcium-vitamin-d-bone-health-india"
@@ -7642,6 +7712,11 @@
    "handle": "calorie-macro-calculator",
    "title": "Calorie &amp; Macro Calculator: Find Your Daily Targets (India)",
    "url": "https://kabo.co.in/blogs/news/calorie-macro-calculator"
+  },
+  {
+   "handle": "calorie-meal-plans-indian",
+   "title": "1200, 1500 and 2000 Calorie Indian Meal Plans (Veg, IFCT-Based)",
+   "url": "https://kabo.co.in/blogs/news/calorie-meal-plans-indian"
   },
   {
    "handle": "calories-in-indian-foods-chart",
@@ -7687,6 +7762,11 @@
    "handle": "carb-and-protein-snack-pairs-india",
    "title": "Carb and Protein Snack Pairs: 12 Easy Indian Combinations",
    "url": "https://kabo.co.in/blogs/news/carb-and-protein-snack-pairs-india"
+  },
+  {
+   "handle": "carbohydrate-foods-list-india",
+   "title": "Carbohydrate Foods List for Indians: Good vs Bad Carbs",
+   "url": "https://kabo.co.in/blogs/news/carbohydrate-foods-list-india"
   },
   {
    "handle": "cardiovascular-champion-a-heart-healthy-duo",
@@ -7824,6 +7904,11 @@
    "url": "https://kabo.co.in/blogs/news/coconut-water-benefits-india"
   },
   {
+   "handle": "coffee-benefits-india",
+   "title": "Coffee Benefits: What Science Says, and How Much Is Safe",
+   "url": "https://kabo.co.in/blogs/news/coffee-benefits-india"
+  },
+  {
    "handle": "coffee-on-empty-stomach-india",
    "title": "Coffee or Chai on an Empty Stomach? What Happens and What to Eat With It",
    "url": "https://kabo.co.in/blogs/news/coffee-on-empty-stomach-india"
@@ -7837,6 +7922,11 @@
    "handle": "cold-flu-nutrition-india",
    "title": "What to Eat With a Cold: Separating Remedy From Folklore",
    "url": "https://kabo.co.in/blogs/news/cold-flu-nutrition-india"
+  },
+  {
+   "handle": "collagen-supplements-do-they-work-india",
+   "title": "Collagen Supplements: Do They Work? An Evidence Check",
+   "url": "https://kabo.co.in/blogs/news/collagen-supplements-do-they-work-india"
   },
   {
    "handle": "college-canteen-mess-food-india",
@@ -7922,6 +8012,21 @@
    "handle": "creatine-for-vegetarians-india",
    "title": "Creatine for Vegetarians in India: What to Know",
    "url": "https://kabo.co.in/blogs/news/creatine-for-vegetarians-india"
+  },
+  {
+   "handle": "creatine-for-women-india",
+   "title": "Creatine for Women: Benefits, Myths and Creatine Gummies",
+   "url": "https://kabo.co.in/blogs/news/creatine-for-women-india"
+  },
+  {
+   "handle": "creatine-hair-loss-india",
+   "title": "Does Creatine Cause Hair Loss? What the Evidence Shows",
+   "url": "https://kabo.co.in/blogs/news/creatine-hair-loss-india"
+  },
+  {
+   "handle": "creatine-side-effects-myths-india",
+   "title": "Creatine Side Effects: Kidneys, Weight Gain and Other Myths",
+   "url": "https://kabo.co.in/blogs/news/creatine-side-effects-myths-india"
   },
   {
    "handle": "cricket-batting-nutrition-india",
@@ -8162,6 +8267,11 @@
    "handle": "drinking-water-quality-india",
    "title": "RO, TDS and Tap Water: What Indian Households Should Know",
    "url": "https://kabo.co.in/blogs/news/drinking-water-quality-india"
+  },
+  {
+   "handle": "dry-skin-winter-nutrition-india",
+   "title": "Dry Skin in Winter: What Food and Vitamins Can and Can't Do",
+   "url": "https://kabo.co.in/blogs/news/dry-skin-winter-nutrition-india"
   },
   {
    "handle": "easy-peasy-mug-cake",
@@ -8779,6 +8889,11 @@
    "url": "https://kabo.co.in/blogs/news/gymnastics-nutrition-india"
   },
   {
+   "handle": "halim-aliv-seeds-benefits-india",
+   "title": "Halim (Aliv) Seeds Benefits: Iron per Spoon and Aliv Ladoo",
+   "url": "https://kabo.co.in/blogs/news/halim-aliv-seeds-benefits-india"
+  },
+  {
    "handle": "handball-nutrition-india",
    "title": "Handball Nutrition: Sprints, Contact and Jump Shots",
    "url": "https://kabo.co.in/blogs/news/handball-nutrition-india"
@@ -8812,6 +8927,11 @@
    "handle": "healthy-breakfast-for-office-workers-in-india",
    "title": "Healthy Breakfast for Office Workers in India: Nutritious Options with KABO",
    "url": "https://kabo.co.in/blogs/news/healthy-breakfast-for-office-workers-in-india"
+  },
+  {
+   "handle": "healthy-food-list-india",
+   "title": "Healthy Food List for Indians: What to Eat Every Day",
+   "url": "https://kabo.co.in/blogs/news/healthy-food-list-india"
   },
   {
    "handle": "healthy-grocery-shopping-india",
@@ -8957,6 +9077,11 @@
    "handle": "high-protein-khichdi-recipe",
    "title": "High-Protein Khichdi (Moong + Dalia Power Bowl)",
    "url": "https://kabo.co.in/blogs/news/high-protein-khichdi-recipe"
+  },
+  {
+   "handle": "high-protein-low-carb-indian-foods",
+   "title": "High-Protein, Low-Carb Indian Foods: A Veg List With Numbers",
+   "url": "https://kabo.co.in/blogs/news/high-protein-low-carb-indian-foods"
   },
   {
    "handle": "high-protein-masala-oats-recipe",
@@ -9245,7 +9370,7 @@
   },
   {
    "handle": "how-protein-helps-hair-growth",
-   "title": "How Protein Helps Hair Growth and Stops Hair Fall",
+   "title": "How Protein Helps Hair Growth and Hair Fall",
    "url": "https://kabo.co.in/blogs/news/how-protein-helps-hair-growth"
   },
   {
@@ -9569,6 +9694,11 @@
    "url": "https://kabo.co.in/blogs/news/iron-rich-indian-foods-for-women"
   },
   {
+   "handle": "iron-tablets-vs-food-india",
+   "title": "Iron Tablets vs Iron-Rich Food: What Indian Women Should Know",
+   "url": "https://kabo.co.in/blogs/news/iron-tablets-vs-food-india"
+  },
+  {
    "handle": "is-an-all-in-one-shake-worth-it-india",
    "title": "Is an All-in-One Nutrition Shake Worth It? A Cost &amp; Value Guide",
    "url": "https://kabo.co.in/blogs/news/is-an-all-in-one-shake-worth-it-india"
@@ -9869,6 +9999,11 @@
    "url": "https://kabo.co.in/blogs/news/kerala-meals-protein-india"
   },
   {
+   "handle": "keratin-supplements-hair-india",
+   "title": "Keratin Supplements: Does Eating Keratin Help Your Hair?",
+   "url": "https://kabo.co.in/blogs/news/keratin-supplements-hair-india"
+  },
+  {
    "handle": "keto-diet-india-what-works",
    "title": "Keto in India: What Works and What Falls Apart",
    "url": "https://kabo.co.in/blogs/news/keto-diet-india-what-works"
@@ -9974,6 +10109,11 @@
    "url": "https://kabo.co.in/blogs/news/low-appetite-cant-eat-much-india"
   },
   {
+   "handle": "low-calorie-indian-foods-weight-loss",
+   "title": "Low-Calorie Indian Foods and Meals That Keep You Full",
+   "url": "https://kabo.co.in/blogs/news/low-calorie-indian-foods-weight-loss"
+  },
+  {
    "handle": "low-calorie-protein-shakes-india",
    "title": "Low-Calorie Protein Shakes: What Counts as Low, and Why",
    "url": "https://kabo.co.in/blogs/news/low-calorie-protein-shakes-india"
@@ -10007,6 +10147,11 @@
    "handle": "magnesium-deficiency-signs-indian-diet",
    "title": "Magnesium Deficiency Signs in India and the Indian Foods That Fix It",
    "url": "https://kabo.co.in/blogs/news/magnesium-deficiency-signs-indian-diet"
+  },
+  {
+   "handle": "magnesium-glycinate-vs-citrate-india",
+   "title": "Magnesium Glycinate vs Citrate vs Oxide: Which Form?",
+   "url": "https://kabo.co.in/blogs/news/magnesium-glycinate-vs-citrate-india"
   },
   {
    "handle": "maitake-mushroom-benefits-india",
@@ -10854,6 +10999,11 @@
    "url": "https://kabo.co.in/blogs/news/nutrition-trends-india-2027"
   },
   {
+   "handle": "nutritional-yeast-india",
+   "title": "Nutritional Yeast in India: Protein, B12 and How to Use It",
+   "url": "https://kabo.co.in/blogs/news/nutritional-yeast-india"
+  },
+  {
    "handle": "oats-vs-dalia-vs-ragi-breakfast-india",
    "title": "Oats vs Dalia vs Ragi: Which Breakfast Bowl Is Better?",
    "url": "https://kabo.co.in/blogs/news/oats-vs-dalia-vs-ragi-breakfast-india"
@@ -11272,6 +11422,11 @@
    "handle": "probiotic-strains-india",
    "title": "Lactobacillus & Bifidobacterium: Key Probiotic Strains (India)",
    "url": "https://kabo.co.in/blogs/news/probiotic-strains-india"
+  },
+  {
+   "handle": "probiotic-supplements-guide-india",
+   "title": "Probiotic Capsules and Sachets: Who Actually Needs Them?",
+   "url": "https://kabo.co.in/blogs/news/probiotic-supplements-guide-india"
   },
   {
    "handle": "probiotics-benefits-india",
@@ -12194,6 +12349,11 @@
    "url": "https://kabo.co.in/blogs/news/running-nutrition-india"
   },
   {
+   "handle": "sabja-basil-seeds-benefits-india",
+   "title": "Sabja (Basil) Seeds Benefits, Side Effects and vs Chia",
+   "url": "https://kabo.co.in/blogs/news/sabja-basil-seeds-benefits-india"
+  },
+  {
    "handle": "salty-cravings-chips-namkeen-india",
    "title": "Why You Crave Salty Snacks — Chips, Namkeen, Bhujia — and What to Do About It",
    "url": "https://kabo.co.in/blogs/news/salty-cravings-chips-namkeen-india"
@@ -12419,6 +12579,11 @@
    "url": "https://kabo.co.in/blogs/news/spinach-powder-benefits-india"
   },
   {
+   "handle": "spirulina-benefits-india",
+   "title": "Spirulina Benefits: Protein, the B12 Myth and Safety",
+   "url": "https://kabo.co.in/blogs/news/spirulina-benefits-india"
+  },
+  {
    "handle": "sprinter-diet-india",
    "title": "Sprinter's Diet: Eating for 100 m to 400 m Speed",
    "url": "https://kabo.co.in/blogs/news/sprinter-diet-india"
@@ -12617,6 +12782,11 @@
    "handle": "the-whole-truth-vs-oziva-india",
    "title": "The Whole Truth vs OZiva: Which Plant Protein Should You Buy?",
    "url": "https://kabo.co.in/blogs/news/the-whole-truth-vs-oziva-india"
+  },
+  {
+   "handle": "thigh-and-arm-fat-women-exercise-india",
+   "title": "Thigh and Arm Fat in Women: What Exercise and Food Can Do",
+   "url": "https://kabo.co.in/blogs/news/thigh-and-arm-fat-women-exercise-india"
   },
   {
    "handle": "third-party-lab-report-protein-powder-india",
@@ -12819,6 +12989,11 @@
    "url": "https://kabo.co.in/blogs/news/vitamin-b12-for-vegetarians-india"
   },
   {
+   "handle": "vitamin-b12-supplements-methylcobalamin-india",
+   "title": "Methylcobalamin vs Cyanocobalamin: B12 Supplements Explained",
+   "url": "https://kabo.co.in/blogs/news/vitamin-b12-supplements-methylcobalamin-india"
+  },
+  {
    "handle": "vitamin-b3-niacin-benefits-india",
    "title": "Vitamin B3 (Niacin) Benefits (India)",
    "url": "https://kabo.co.in/blogs/news/vitamin-b3-niacin-benefits-india"
@@ -12852,6 +13027,16 @@
    "handle": "vitamin-d-deficiency-india-vegetarian",
    "title": "Vitamin D Deficiency in India: Why It's So Common",
    "url": "https://kabo.co.in/blogs/news/vitamin-d-deficiency-india-vegetarian"
+  },
+  {
+   "handle": "vitamin-d-rich-foods-india",
+   "title": "Vitamin D Rich Foods for Vegetarians in India, Ranked",
+   "url": "https://kabo.co.in/blogs/news/vitamin-d-rich-foods-india"
+  },
+  {
+   "handle": "vitamin-d3-supplements-india",
+   "title": "Vitamin D3 Tablets, Sachets or Sun? What Indians Should Know",
+   "url": "https://kabo.co.in/blogs/news/vitamin-d3-supplements-india"
   },
   {
    "handle": "vitamin-deficiency-in-india",
@@ -12952,6 +13137,11 @@
    "handle": "weight-gain-powder-women-what-to-check-india",
    "title": "Weight Gain Powder for Women: What to Check Before Buying",
    "url": "https://kabo.co.in/blogs/news/weight-gain-powder-women-what-to-check-india"
+  },
+  {
+   "handle": "weight-loss-exercises-at-home-india",
+   "title": "Weight-Loss Exercises at Home: A 30-Day Plan With Calorie Maths",
+   "url": "https://kabo.co.in/blogs/news/weight-loss-exercises-at-home-india"
   },
   {
    "handle": "weight-loss-plateau-india",
