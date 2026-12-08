@@ -8,6 +8,7 @@ database to run, and the free host sleeping or restarting loses nothing.
   POST /push/subscribe     {"subscription": {...}, "path": "/", "browser": "Chrome Android"}
   POST /push/unsubscribe   {"endpoint": "..."}
   POST /push/click         {"campaign": "...", "subscriber": "<32 hex>"}
+  POST /push/event         {"e": "shown|yes|later|allowed|denied"}  anonymous daily opt-in counts (8 Dec 2026)
   GET  /push/health        {"configured": true|false}
 
 Only browsers on kabo.co.in may call it (Origin check). No IP address is
@@ -27,7 +28,7 @@ import threading
 import time
 import urllib.parse
 import urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 API = "2025-07"
 ORIGINS = {"https://kabo.co.in", "https://www.kabo.co.in"}
@@ -130,7 +131,34 @@ def click(p):
     return 200, {"ok": True}
 
 
-ROUTES = {"/push/subscribe": subscribe, "/push/unsubscribe": unsubscribe, "/push/click": click}
+EVENTS = ("shown", "yes", "later", "allowed", "denied")
+IST = timezone(timedelta(hours=5, minutes=30))
+_stat_lock = threading.Lock()
+
+
+def event(p):
+    """Anonymous opt-in funnel counts per IST day (metaobject kabo_push_stat, handle day-YYYY-MM-DD).
+    shown = card displayed, yes = tapped "Yes", later = "Maybe later"/close, allowed/denied = browser prompt answer."""
+    e = p.get("e")
+    if e not in EVENTS:
+        return 400, {"error": "unknown event"}
+    day = datetime.now(IST).strftime("%Y-%m-%d")
+    h = "day-" + day
+    with _stat_lock:  # one process on Render, so this serialises the read-modify-write
+        q = 'query($h: MetaobjectHandleInput!) { metaobjectByHandle(handle: $h) { fields { key value } } }'
+        cur = _gql(q, {"h": {"type": "kabo_push_stat", "handle": h}})["metaobjectByHandle"]
+        c = {f["key"]: f["value"] for f in (cur or {}).get("fields", [])}
+        vals = {k: str(int(c.get(k) or 0) + (1 if k == e else 0)) for k in EVENTS}
+        m = """mutation($h: MetaobjectHandleInput!, $m: MetaobjectUpsertInput!) { metaobjectUpsert(handle: $h, metaobject: $m) {
+          userErrors { message } } }"""
+        r = _gql(m, {"h": {"type": "kabo_push_stat", "handle": h},
+                     "m": {"fields": [{"key": "date", "value": day}] + [{"key": k, "value": v} for k, v in vals.items()]}})
+        if r["metaobjectUpsert"]["userErrors"]:
+            raise RuntimeError(str(r["metaobjectUpsert"]["userErrors"])[:300])
+    return 200, {"ok": True}
+
+
+ROUTES = {"/push/subscribe": subscribe, "/push/unsubscribe": unsubscribe, "/push/click": click, "/push/event": event}
 
 
 def handle_post(path, origin, raw):
